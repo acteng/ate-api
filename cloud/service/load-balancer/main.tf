@@ -47,7 +47,7 @@ resource "google_compute_url_map" "ate_api" {
 resource "google_compute_ssl_policy" "ate_api" {
   name            = "ate-api"
   profile         = "RESTRICTED"
-  min_tls_version = "TLS_1_2"
+  min_tls_version = "TLS_1_3"
 }
 
 resource "google_compute_target_https_proxy" "ate_api_https" {
